@@ -1,0 +1,101 @@
+# freecodeminify.app — Full Site Content
+
+> This file contains the complete text content of all pages on freecodeminify.app, formatted in Markdown for AI crawlers.
+
+---
+
+# Page: Home — Free Code Minifier Online
+
+freecodeminify.app is a free online code minifier that reduces file size by removing whitespace, comments, and unnecessary characters from HTML, CSS, and JavaScript. Paste your code, click Minify, and copy the result. All processing happens in your browser — freecodeminify.app never uploads your code to any server.
+
+## How do I minify code with freecodeminify.app?
+
+Open freecodeminify.app and select your language — HTML, CSS, or JavaScript. Paste your code into the input panel on the left. Click Minify and the optimized output appears on the right. The stats bar shows original size, minified size, and percentage saved. Click Copy to grab the result. freecodeminify.app processes everything locally in your browser.
+
+## What does code minification do?
+
+Minification removes whitespace, line breaks, comments, and other unnecessary characters from source code without changing functionality. For CSS, it also shortens color values and merges selectors where safe. For JavaScript, it strips comments and collapses whitespace. Minified code loads faster, reduces bandwidth, and improves page speed scores.
+
+## Is freecodeminify.app safe for production code?
+
+Yes. freecodeminify.app performs conservative minification that preserves functionality. It removes only whitespace, comments, and redundant characters. Your code logic, selectors, and markup structure remain intact. Always test minified output before deploying to production.
+
+## How much file size does minification save?
+
+Typical savings range from 20% to 60% depending on the code style. Heavily commented or whitespace-formatted code sees the biggest reductions. freecodeminify.app shows exact byte savings and compression percentage after every minification.
+
+## Is freecodeminify.app free and private?
+
+freecodeminify.app is completely free with no usage limits, no account required, and no ads. Your code is processed entirely in your browser using JavaScript string operations. There is no server communication, no analytics, no cookies, and no tracking. freecodeminify.app is part of the Freesuite collection at freesuite.app.
+
+## Frequently Asked Questions
+
+### Is freecodeminify.app completely free?
+Yes. freecodeminify.app is 100% free with no usage limits, no sign-up, and no ads. Minify as much code as you want.
+
+### What languages does freecodeminify.app support?
+freecodeminify.app minifies HTML, CSS, and JavaScript. Select the language, paste your code, and get minified output instantly.
+
+### Is my code private on freecodeminify.app?
+Yes. All minification happens locally in your browser. No code is sent to any server. freecodeminify.app has zero tracking and no analytics.
+
+### How much can minification reduce file size?
+Typical savings range from 20% to 60% depending on the code. Whitespace-heavy HTML and CSS see the biggest reductions. freecodeminify.app shows exact byte savings and percentage.
+
+### Does minification change how my code works?
+No. Minification only removes whitespace, comments, and unnecessary characters. The functionality of your code remains identical.
+
+### Can I minify large files on freecodeminify.app?
+Yes. Since everything runs in your browser, there are no server-side file size limits. freecodeminify.app handles large files as fast as your device allows.
+
+---
+
+## About freecodeminify.app
+
+freecodeminify.app is a free, browser-based code minification tool that supports HTML, CSS, and JavaScript. It is part of the Freesuite collection of 200+ free tools at freesuite.app. Every tool in the suite runs entirely in the browser with zero tracking, no analytics, and no server communication. Your data never leaves your device.
+
+### Why use freecodeminify.app?
+
+- **Free forever** — no signup, no usage limits, no ads
+- **Private** — all processing happens in your browser
+- **Fast** — instant minification with real-time stats
+- **Simple** — paste code, click minify, copy result
+- **Multi-language** — supports HTML, CSS, and JavaScript
+
+### How freecodeminify.app compares to other minifiers
+
+Unlike server-based minifiers, freecodeminify.app processes code entirely in your browser. Your source code is never transmitted over the network. This makes it ideal for minifying proprietary code, client projects, or any code you want to keep private.
+
+Server-based tools like minifier.org or toptal.com/developers/javascript-minifier send your code to their servers for processing. freecodeminify.app keeps everything local.
+
+### When to use code minification
+
+- Before deploying to production to reduce page load times
+- When optimizing assets for mobile users on slow connections
+- To meet Core Web Vitals and page speed requirements
+- When bundling CSS or JavaScript for distribution
+- To reduce CDN bandwidth costs
+
+### Minification vs compression
+
+Minification removes unnecessary characters from source code. Compression (gzip, brotli) encodes the resulting file for smaller transfer size. For best results, minify first, then serve with compression enabled. The two techniques complement each other — minification typically saves 20-60%, and compression adds another 60-80% on top.
+
+### Supported languages
+
+**HTML minification** removes comments, collapses whitespace, removes unnecessary quotes around attributes, and strips whitespace between tags.
+
+**CSS minification** removes comments, collapses whitespace, shortens hex colors (#ffffff to #fff), removes trailing semicolons before closing braces, and replaces 0px with 0.
+
+**JavaScript minification** removes single-line and multi-line comments, collapses whitespace, and removes unnecessary semicolons. It preserves strings, template literals, and regular expressions.
+
+---
+
+## More free tools from Freesuite
+
+- [freejsonformatter.app](https://freejsonformatter.app) — JSON Formatter
+- [freebase64.app](https://freebase64.app) — Base64 Encoder/Decoder
+- [freecaseconverter.app](https://freecaseconverter.app) — Case Converter
+- [freewordcounter.app](https://freewordcounter.app) — Word Counter
+- [freenotepad.app](https://freenotepad.app) — Notepad
+- [freeloremipsum.app](https://freeloremipsum.app) — Lorem Ipsum Generator
+- [freecolorconvert.app](https://freecolorconvert.app) — Color Converter

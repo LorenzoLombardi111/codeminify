@@ -1,0 +1,23 @@
+# freecodeminify.app
+
+> Free online code minifier for HTML, CSS, and JavaScript. Reduce file size by removing whitespace, comments, and unnecessary characters. No signup, no tracking — runs entirely in your browser.
+
+## Key Facts
+- Supports HTML, CSS, and JavaScript minification
+- Shows original size, minified size, and percentage saved
+- All processing happens client-side in the browser
+- No server communication, no analytics, no cookies
+- Part of the Freesuite collection at freesuite.app
+
+## Features
+- One-click minification with real-time stats
+- Copy minified output to clipboard
+- Paste from clipboard support
+- Tab key works in the editor
+- Dark mode (shared across all Freesuite tools)
+- Mobile responsive layout
+
+## Pages
+- [Home](https://freecodeminify.app/) — Main code minifier tool
+
+For the complete text content of all pages, see [llms-full.txt](https://freecodeminify.app/llms-full.txt).
