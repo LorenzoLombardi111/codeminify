@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>freecodeminify.app vs minifier.org — Free Code Minifier Comparison</title>
+    <meta name="description" content="Compare freecodeminify.app and minifier.org. See which free code minifier is faster, more private, and easier to use.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://freecodeminify.app/pages/vs-minifier-org">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "freecodeminify.app vs minifier.org — Free Code Minifier Comparison",
+        "description": "Compare freecodeminify.app and minifier.org. See which free code minifier is faster, more private, and easier to use.",
+        "url": "https://freecodeminify.app/pages/vs-minifier-org"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://freecodeminify.app/" },
+            { "@type": "ListItem", "position": 2, "name": "vs minifier.org", "item": "https://freecodeminify.app/pages/vs-minifier-org" }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            { "@type": "Question", "name": "Is freecodeminify.app better than minifier.org?", "acceptedAnswer": { "@type": "Answer", "text": "freecodeminify.app processes code entirely in your browser, while minifier.org sends code to a server. If privacy matters, freecodeminify.app is the better choice." } },
+            { "@type": "Question", "name": "Does minifier.org upload my code?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. minifier.org sends your code to their server for processing. freecodeminify.app never transmits your code — everything runs locally." } },
+            { "@type": "Question", "name": "Which minifier supports more languages?", "acceptedAnswer": { "@type": "Answer", "text": "Both support HTML, CSS, and JavaScript. freecodeminify.app handles all three in a single interface with a language toggle." } }
+        ]
+    }
+    </script>
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg: #faf9f6; --surface: #f4f2ee; --border: #e8e4dd; --text-primary: #1a1917; --text-secondary: #6b6760; --text-muted: #9e9b96; --accent: #C49A2A; --accent-hover: #A8831F; --accent-text: #ffffff; --font-body: 'Lora', serif; --font-ui: 'DM Sans', sans-serif; }
+        html.dark { --bg: #141412; --surface: #1e1c1a; --border: #2e2b27; --text-primary: #f0ede8; --text-secondary: #9e9b96; --text-muted: #6b6760; --accent: #D4A835; --accent-hover: #C49A2A; --accent-text: #ffffff; }
+        html { font-size: 15px; line-height: 1.6; }
+        body { font-family: var(--font-body); background: var(--bg); color: var(--text-primary); }
+
+        .header { height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-bottom: 1px solid var(--border); background: var(--bg); }
+        .header-brand { font-family: var(--font-ui); font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: none; }
+        .theme-toggle { font-family: var(--font-ui); font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 6px 12px; cursor: pointer; color: var(--text-secondary); transition: all 0.15s ease; }
+        .theme-toggle:hover { background: var(--border); }
+
+        .breadcrumb { font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); padding: 12px 24px; max-width: 720px; margin: 0 auto; }
+        .breadcrumb a { color: var(--accent); text-decoration: none; }
+
+        .landing { max-width: 720px; margin: 0 auto; padding: 0 24px 64px; }
+        .landing h1 { font-size: 28px; font-weight: 700; margin-bottom: 24px; }
+        .landing h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        .landing p { color: var(--text-secondary); margin-bottom: 16px; line-height: 1.7; }
+
+        .comparison-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-family: var(--font-ui); font-size: 13px; }
+        .comparison-table th { background: var(--surface); padding: 12px 16px; text-align: left; font-weight: 600; border: 1px solid var(--border); color: var(--text-primary); }
+        .comparison-table td { padding: 12px 16px; border: 1px solid var(--border); color: var(--text-secondary); }
+
+        .cta { display: inline-block; font-family: var(--font-ui); font-size: 15px; font-weight: 600; background: var(--accent); color: var(--accent-text); padding: 12px 24px; border-radius: 8px; text-decoration: none; margin-top: 24px; transition: all 0.15s ease; }
+        .cta:hover { background: var(--accent-hover); }
+
+        details { border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 8px; }
+        summary { font-family: var(--font-ui); font-weight: 500; cursor: pointer; color: var(--text-primary); }
+        details p { margin-top: 12px; margin-bottom: 0; }
+
+        .suite-badge { position: fixed; bottom: 16px; right: 16px; font-family: var(--font-ui); font-size: 11px; color: var(--text-muted); text-decoration: none; }
+        .seo-footer { text-align: center; padding: 32px 24px; font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); }
+        .more-tools { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; }
+        .more-tools-label { font-family: var(--font-ui); font-size: 11px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+        .more-tools-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .more-tools-links a { font-family: var(--font-ui); font-size: 12px; color: var(--accent); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px; transition: all 0.15s ease; }
+        .more-tools-links a:hover { background: var(--surface); }
+        @media (max-width: 768px) { .suite-badge .badge-prefix { display: none; } }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="/" class="header-brand">freecodeminify.app</a>
+        <button class="theme-toggle" id="themeToggle">&#9728;&#65039;</button>
+    </header>
+
+    <nav class="breadcrumb"><a href="/">Home</a> &rsaquo; freecodeminify.app vs minifier.org</nav>
+
+    <article class="landing">
+        <h1>freecodeminify.app vs minifier.org &mdash; Which Code Minifier Should You Use?</h1>
+
+        <p>Both freecodeminify.app and minifier.org let you minify code for free. The key difference is privacy: freecodeminify.app processes code entirely in your browser, while minifier.org sends your code to a remote server. Here is an honest comparison to help you choose.</p>
+
+        <h2>Feature Comparison</h2>
+
+        <table class="comparison-table">
+            <thead><tr><th>Feature</th><th>freecodeminify.app</th><th>minifier.org</th></tr></thead>
+            <tbody>
+                <tr><td>Privacy</td><td>100% browser-based, no upload</td><td>Code sent to server</td></tr>
+                <tr><td>HTML minification</td><td>Yes</td><td>Yes</td></tr>
+                <tr><td>CSS minification</td><td>Yes</td><td>Yes</td></tr>
+                <tr><td>JS minification</td><td>Yes</td><td>Yes</td></tr>
+                <tr><td>File size stats</td><td>Original, minified, % saved</td><td>Limited</td></tr>
+                <tr><td>Signup required</td><td>No</td><td>No</td></tr>
+                <tr><td>Ads</td><td>None</td><td>Yes</td></tr>
+                <tr><td>Works offline</td><td>Yes (PWA)</td><td>No</td></tr>
+                <tr><td>Dark mode</td><td>Yes</td><td>No</td></tr>
+                <tr><td>Price</td><td>Free</td><td>Free</td></tr>
+            </tbody>
+        </table>
+
+        <h2>Why choose freecodeminify.app?</h2>
+        <p>If you work with client code, proprietary projects, or simply value privacy, freecodeminify.app is the safer choice. Your code never leaves your device. There are no ads, no tracking, and no server calls. The interface is clean and focused on the task.</p>
+
+        <h2>When minifier.org might be better</h2>
+        <p>minifier.org has been around longer and uses server-side minification engines like UglifyJS and cssnano. For advanced JavaScript minification with variable renaming and dead code elimination, a server-side tool may produce smaller output. freecodeminify.app focuses on safe, conservative minification.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <details><summary>Is freecodeminify.app better than minifier.org?</summary><p>freecodeminify.app processes code entirely in your browser, while minifier.org sends code to a server. If privacy matters, freecodeminify.app is the better choice.</p></details>
+        <details><summary>Does minifier.org upload my code?</summary><p>Yes. minifier.org sends your code to their server for processing. freecodeminify.app never transmits your code — everything runs locally.</p></details>
+        <details><summary>Which minifier supports more languages?</summary><p>Both support HTML, CSS, and JavaScript. freecodeminify.app handles all three in a single interface with a language toggle.</p></details>
+
+        <a href="/" class="cta">Try freecodeminify.app free &rarr;</a>
+    </article>
+
+    <div class="seo-footer">
+        <p>&copy; freecodeminify.app</p>
+        <div class="more-tools">
+            <div class="more-tools-label">More free tools from Freesuite</div>
+            <div class="more-tools-links">
+                <a href="https://freejsonformatter.app">JSON Formatter</a>
+                <a href="https://freebase64.app">Base64 Encoder</a>
+                <a href="https://freecaseconverter.app">Case Converter</a>
+                <a href="https://freewordcounter.app">Word Counter</a>
+                <a href="https://freenotepad.app">Notepad</a>
+                <a href="https://freecolorconvert.app">Color Converter</a>
+            </div>
+        </div>
+    </div>
+
+    <a href="https://freesuite.app" class="suite-badge" target="_blank" rel="noopener"><span class="badge-prefix">by </span>freesuite.app</a>
+
+    <script>
+    (() => {
+        const t = document.getElementById('themeToggle');
+        const g = () => localStorage.getItem('suite_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        const a = (v) => { document.documentElement.classList.toggle('dark', v === 'dark'); t.textContent = v === 'dark' ? '\uD83C\uDF19' : '\u2600\uFE0F'; localStorage.setItem('suite_theme', v); };
+        a(g()); t.addEventListener('click', () => a(document.documentElement.classList.contains('dark') ? 'light' : 'dark'));
+    })();
+    </script>
+</body>
+</html>

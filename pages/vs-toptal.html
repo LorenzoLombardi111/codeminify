@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>freecodeminify.app vs Toptal Minifier — Free Code Minifier Comparison</title>
+    <meta name="description" content="Compare freecodeminify.app and Toptal's JavaScript minifier. Privacy-first browser minification vs server-based processing.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://freecodeminify.app/pages/vs-toptal">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Article", "headline": "freecodeminify.app vs Toptal Minifier", "url": "https://freecodeminify.app/pages/vs-toptal" }
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://freecodeminify.app/" },
+        { "@type": "ListItem", "position": 2, "name": "vs Toptal", "item": "https://freecodeminify.app/pages/vs-toptal" }
+    ]}
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        { "@type": "Question", "name": "Is freecodeminify.app better than Toptal's minifier?", "acceptedAnswer": { "@type": "Answer", "text": "freecodeminify.app keeps your code private — it never leaves your browser. Toptal sends code to their server. For privacy-sensitive projects, freecodeminify.app is the better option." } },
+        { "@type": "Question", "name": "Does Toptal's minifier support CSS and HTML?", "acceptedAnswer": { "@type": "Answer", "text": "Toptal offers separate tools for JavaScript, CSS, and HTML. freecodeminify.app combines all three in one interface with a simple language toggle." } },
+        { "@type": "Question", "name": "Which produces smaller JavaScript output?", "acceptedAnswer": { "@type": "Answer", "text": "Toptal uses UglifyJS server-side which can rename variables for smaller output. freecodeminify.app uses conservative minification that preserves all names, making it safer but slightly less aggressive." } }
+    ]}
+    </script>
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg: #faf9f6; --surface: #f4f2ee; --border: #e8e4dd; --text-primary: #1a1917; --text-secondary: #6b6760; --text-muted: #9e9b96; --accent: #C49A2A; --accent-hover: #A8831F; --accent-text: #ffffff; --font-body: 'Lora', serif; --font-ui: 'DM Sans', sans-serif; }
+        html.dark { --bg: #141412; --surface: #1e1c1a; --border: #2e2b27; --text-primary: #f0ede8; --text-secondary: #9e9b96; --text-muted: #6b6760; --accent: #D4A835; --accent-hover: #C49A2A; --accent-text: #ffffff; }
+        html { font-size: 15px; line-height: 1.6; } body { font-family: var(--font-body); background: var(--bg); color: var(--text-primary); }
+        .header { height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-bottom: 1px solid var(--border); background: var(--bg); }
+        .header-brand { font-family: var(--font-ui); font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: none; }
+        .theme-toggle { font-family: var(--font-ui); font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 6px 12px; cursor: pointer; color: var(--text-secondary); transition: all 0.15s ease; }
+        .theme-toggle:hover { background: var(--border); }
+        .breadcrumb { font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); padding: 12px 24px; max-width: 720px; margin: 0 auto; }
+        .breadcrumb a { color: var(--accent); text-decoration: none; }
+        .landing { max-width: 720px; margin: 0 auto; padding: 0 24px 64px; }
+        .landing h1 { font-size: 28px; font-weight: 700; margin-bottom: 24px; }
+        .landing h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        .landing p { color: var(--text-secondary); margin-bottom: 16px; line-height: 1.7; }
+        .comparison-table { width: 100%; border-collapse: collapse; margin: 24px 0; font-family: var(--font-ui); font-size: 13px; }
+        .comparison-table th { background: var(--surface); padding: 12px 16px; text-align: left; font-weight: 600; border: 1px solid var(--border); color: var(--text-primary); }
+        .comparison-table td { padding: 12px 16px; border: 1px solid var(--border); color: var(--text-secondary); }
+        .cta { display: inline-block; font-family: var(--font-ui); font-size: 15px; font-weight: 600; background: var(--accent); color: var(--accent-text); padding: 12px 24px; border-radius: 8px; text-decoration: none; margin-top: 24px; transition: all 0.15s ease; }
+        .cta:hover { background: var(--accent-hover); }
+        details { border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 8px; }
+        summary { font-family: var(--font-ui); font-weight: 500; cursor: pointer; color: var(--text-primary); }
+        details p { margin-top: 12px; margin-bottom: 0; }
+        .suite-badge { position: fixed; bottom: 16px; right: 16px; font-family: var(--font-ui); font-size: 11px; color: var(--text-muted); text-decoration: none; }
+        .seo-footer { text-align: center; padding: 32px 24px; font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); }
+        .more-tools { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; }
+        .more-tools-label { font-family: var(--font-ui); font-size: 11px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+        .more-tools-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .more-tools-links a { font-family: var(--font-ui); font-size: 12px; color: var(--accent); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px; transition: all 0.15s ease; }
+        .more-tools-links a:hover { background: var(--surface); }
+    </style>
+</head>
+<body>
+    <header class="header"><a href="/" class="header-brand">freecodeminify.app</a><button class="theme-toggle" id="themeToggle">&#9728;&#65039;</button></header>
+    <nav class="breadcrumb"><a href="/">Home</a> &rsaquo; freecodeminify.app vs Toptal</nav>
+
+    <article class="landing">
+        <h1>freecodeminify.app vs Toptal Minifier &mdash; Privacy-First vs Server-Based</h1>
+        <p>Toptal offers separate JavaScript, CSS, and HTML minifiers that are popular among developers. freecodeminify.app combines all three in one tool that runs entirely in your browser. Here is how they compare.</p>
+
+        <h2>Feature Comparison</h2>
+        <table class="comparison-table">
+            <thead><tr><th>Feature</th><th>freecodeminify.app</th><th>Toptal Minifier</th></tr></thead>
+            <tbody>
+                <tr><td>Privacy</td><td>100% browser-based</td><td>Code sent to server</td></tr>
+                <tr><td>Languages</td><td>HTML + CSS + JS in one tool</td><td>Separate tools per language</td></tr>
+                <tr><td>Variable renaming (JS)</td><td>No (safe mode)</td><td>Yes (UglifyJS)</td></tr>
+                <tr><td>File size stats</td><td>Original, minified, % saved</td><td>Shows compressed size</td></tr>
+                <tr><td>Ads</td><td>None</td><td>Minimal</td></tr>
+                <tr><td>Works offline</td><td>Yes</td><td>No</td></tr>
+                <tr><td>Dark mode</td><td>Yes</td><td>No</td></tr>
+                <tr><td>Price</td><td>Free</td><td>Free</td></tr>
+            </tbody>
+        </table>
+
+        <h2>Why choose freecodeminify.app?</h2>
+        <p>freecodeminify.app keeps your code on your device. No server round-trip means faster results and zero risk of code exposure. The unified interface handles HTML, CSS, and JavaScript without switching between separate tools.</p>
+
+        <h2>When Toptal might be better</h2>
+        <p>Toptal's JavaScript minifier uses UglifyJS, which can rename variables and remove dead code for maximum compression. If you need the smallest possible JavaScript bundle and don't mind sending code to a server, Toptal produces more aggressive output.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <details><summary>Is freecodeminify.app better than Toptal's minifier?</summary><p>freecodeminify.app keeps your code private — it never leaves your browser. Toptal sends code to their server. For privacy-sensitive projects, freecodeminify.app is the better option.</p></details>
+        <details><summary>Does Toptal's minifier support CSS and HTML?</summary><p>Toptal offers separate tools for JavaScript, CSS, and HTML. freecodeminify.app combines all three in one interface with a simple language toggle.</p></details>
+        <details><summary>Which produces smaller JavaScript output?</summary><p>Toptal uses UglifyJS server-side which can rename variables for smaller output. freecodeminify.app uses conservative minification that preserves all names, making it safer but slightly less aggressive.</p></details>
+
+        <a href="/" class="cta">Try freecodeminify.app free &rarr;</a>
+    </article>
+
+    <div class="seo-footer"><p>&copy; freecodeminify.app</p><div class="more-tools"><div class="more-tools-label">More free tools from Freesuite</div><div class="more-tools-links"><a href="https://freejsonformatter.app">JSON Formatter</a><a href="https://freebase64.app">Base64 Encoder</a><a href="https://freecaseconverter.app">Case Converter</a><a href="https://freewordcounter.app">Word Counter</a><a href="https://freenotepad.app">Notepad</a><a href="https://freecolorconvert.app">Color Converter</a></div></div></div>
+    <a href="https://freesuite.app" class="suite-badge" target="_blank" rel="noopener"><span class="badge-prefix">by </span>freesuite.app</a>
+    <script>(()=>{const t=document.getElementById('themeToggle');const g=()=>localStorage.getItem('suite_theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const a=(v)=>{document.documentElement.classList.toggle('dark',v==='dark');t.textContent=v==='dark'?'\uD83C\uDF19':'\u2600\uFE0F';localStorage.setItem('suite_theme',v);};a(g());t.addEventListener('click',()=>a(document.documentElement.classList.contains('dark')?'light':'dark'));})();</script>
+</body>
+</html>

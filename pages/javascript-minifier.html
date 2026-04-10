@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free JavaScript Minifier Online — Minify JS Instantly | freecodeminify.app</title>
+    <meta name="description" content="Minify JavaScript online for free. Remove comments, whitespace, and reduce file size. No signup, no upload — runs in your browser.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://freecodeminify.app/pages/javascript-minifier">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Article", "headline": "Free JavaScript Minifier Online", "url": "https://freecodeminify.app/pages/javascript-minifier" }
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://freecodeminify.app/" },
+        { "@type": "ListItem", "position": 2, "name": "JavaScript Minifier", "item": "https://freecodeminify.app/pages/javascript-minifier" }
+    ]}
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        { "@type": "Question", "name": "What does JavaScript minification remove?", "acceptedAnswer": { "@type": "Answer", "text": "JavaScript minification removes single-line and multi-line comments, collapses whitespace, and removes unnecessary semicolons and line breaks. Strings, template literals, and regex are preserved." } },
+        { "@type": "Question", "name": "Does freecodeminify.app rename variables?", "acceptedAnswer": { "@type": "Answer", "text": "No. freecodeminify.app uses conservative minification that preserves all variable and function names. This is safer but produces slightly larger output than tools like Terser or UglifyJS." } },
+        { "@type": "Question", "name": "How much does JS minification save?", "acceptedAnswer": { "@type": "Answer", "text": "JavaScript minification typically saves 30-60% of file size. Heavily commented code with verbose formatting sees the biggest reductions." } }
+    ]}
+    </script>
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg: #faf9f6; --surface: #f4f2ee; --border: #e8e4dd; --text-primary: #1a1917; --text-secondary: #6b6760; --text-muted: #9e9b96; --accent: #C49A2A; --accent-hover: #A8831F; --accent-text: #ffffff; --font-body: 'Lora', serif; --font-ui: 'DM Sans', sans-serif; }
+        html.dark { --bg: #141412; --surface: #1e1c1a; --border: #2e2b27; --text-primary: #f0ede8; --text-secondary: #9e9b96; --text-muted: #6b6760; --accent: #D4A835; --accent-hover: #C49A2A; --accent-text: #ffffff; }
+        html { font-size: 15px; line-height: 1.6; } body { font-family: var(--font-body); background: var(--bg); color: var(--text-primary); }
+        .header { height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-bottom: 1px solid var(--border); background: var(--bg); }
+        .header-brand { font-family: var(--font-ui); font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: none; }
+        .theme-toggle { font-family: var(--font-ui); font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 6px 12px; cursor: pointer; color: var(--text-secondary); transition: all 0.15s ease; }
+        .theme-toggle:hover { background: var(--border); }
+        .breadcrumb { font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); padding: 12px 24px; max-width: 720px; margin: 0 auto; }
+        .breadcrumb a { color: var(--accent); text-decoration: none; }
+        .landing { max-width: 720px; margin: 0 auto; padding: 0 24px 64px; }
+        .landing h1 { font-size: 28px; font-weight: 700; margin-bottom: 24px; }
+        .landing h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        .landing p { color: var(--text-secondary); margin-bottom: 16px; line-height: 1.7; }
+        .cta { display: inline-block; font-family: var(--font-ui); font-size: 15px; font-weight: 600; background: var(--accent); color: var(--accent-text); padding: 12px 24px; border-radius: 8px; text-decoration: none; margin-top: 24px; transition: all 0.15s ease; }
+        .cta:hover { background: var(--accent-hover); }
+        details { border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 8px; }
+        summary { font-family: var(--font-ui); font-weight: 500; cursor: pointer; color: var(--text-primary); }
+        details p { margin-top: 12px; margin-bottom: 0; }
+        .suite-badge { position: fixed; bottom: 16px; right: 16px; font-family: var(--font-ui); font-size: 11px; color: var(--text-muted); text-decoration: none; }
+        .seo-footer { text-align: center; padding: 32px 24px; font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); }
+        .more-tools { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; }
+        .more-tools-label { font-family: var(--font-ui); font-size: 11px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+        .more-tools-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .more-tools-links a { font-family: var(--font-ui); font-size: 12px; color: var(--accent); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px; transition: all 0.15s ease; }
+        .more-tools-links a:hover { background: var(--surface); }
+    </style>
+</head>
+<body>
+    <header class="header"><a href="/" class="header-brand">freecodeminify.app</a><button class="theme-toggle" id="themeToggle">&#9728;&#65039;</button></header>
+    <nav class="breadcrumb"><a href="/">Home</a> &rsaquo; JavaScript Minifier</nav>
+
+    <article class="landing">
+        <h1>Free JavaScript Minifier Online &mdash; Reduce JS File Size Instantly</h1>
+        <p>freecodeminify.app minifies JavaScript by stripping comments, collapsing whitespace, and removing unnecessary characters. Paste your JS code and get a smaller file instantly. No signup, no server upload &mdash; your code stays in your browser.</p>
+
+        <h2>What does JavaScript minification remove?</h2>
+        <p>JavaScript minification on freecodeminify.app removes single-line comments (//), multi-line comments (/* */), extra whitespace, unnecessary line breaks, and redundant semicolons. String literals, template literals, and regular expressions are correctly detected and preserved.</p>
+
+        <h2>Does freecodeminify.app rename variables?</h2>
+        <p>No. freecodeminify.app performs conservative minification that preserves all variable names, function names, and identifiers. This approach is safer and produces output that is easier to debug. For aggressive minification with variable renaming, use build tools like Terser or esbuild in your development pipeline.</p>
+
+        <h2>How much space does JS minification save?</h2>
+        <p>JavaScript minification typically saves 30-60% of file size. Libraries with extensive documentation comments see the biggest reductions. A 100KB script with JSDoc comments can drop to 40-60KB after minification. Adding gzip compression further reduces transfer size by 60-80%.</p>
+
+        <h2>When should you minify JavaScript?</h2>
+        <p>Minify JavaScript before deploying to production. Smaller scripts download faster, parse faster, and execute sooner. This directly improves Time to Interactive and First Input Delay metrics. For development, keep the original formatted source and only serve minified code in production.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <details><summary>What does JavaScript minification remove?</summary><p>JavaScript minification removes single-line and multi-line comments, collapses whitespace, and removes unnecessary semicolons and line breaks. Strings, template literals, and regex are preserved.</p></details>
+        <details><summary>Does freecodeminify.app rename variables?</summary><p>No. freecodeminify.app uses conservative minification that preserves all variable and function names. This is safer but produces slightly larger output than tools like Terser or UglifyJS.</p></details>
+        <details><summary>How much does JS minification save?</summary><p>JavaScript minification typically saves 30-60% of file size. Heavily commented code with verbose formatting sees the biggest reductions.</p></details>
+
+        <a href="/" class="cta">Minify your JavaScript free &rarr;</a>
+    </article>
+
+    <div class="seo-footer"><p>&copy; freecodeminify.app</p><div class="more-tools"><div class="more-tools-label">More free tools from Freesuite</div><div class="more-tools-links"><a href="https://freejsonformatter.app">JSON Formatter</a><a href="https://freebase64.app">Base64 Encoder</a><a href="https://freecaseconverter.app">Case Converter</a><a href="https://freewordcounter.app">Word Counter</a><a href="https://freenotepad.app">Notepad</a><a href="https://freecolorconvert.app">Color Converter</a></div></div></div>
+    <a href="https://freesuite.app" class="suite-badge" target="_blank" rel="noopener"><span class="badge-prefix">by </span>freesuite.app</a>
+    <script>(()=>{const t=document.getElementById('themeToggle');const g=()=>localStorage.getItem('suite_theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const a=(v)=>{document.documentElement.classList.toggle('dark',v==='dark');t.textContent=v==='dark'?'\uD83C\uDF19':'\u2600\uFE0F';localStorage.setItem('suite_theme',v);};a(g());t.addEventListener('click',()=>a(document.documentElement.classList.contains('dark')?'light':'dark'));})();</script>
+</body>
+</html>

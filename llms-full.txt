@@ -90,6 +90,58 @@ Minification removes unnecessary characters from source code. Compression (gzip,
 
 ---
 
+# Page: freecodeminify.app vs minifier.org
+
+Both freecodeminify.app and minifier.org let you minify code for free. The key difference is privacy: freecodeminify.app processes code entirely in your browser, while minifier.org sends your code to a remote server.
+
+freecodeminify.app offers 100% browser-based processing with no code upload, supports HTML, CSS, and JavaScript in one interface, shows original size, minified size, and percentage saved, has no ads, works offline as a PWA, and includes dark mode. minifier.org sends code to a server, supports similar languages, shows limited stats, has ads, requires internet, and has no dark mode. Both are free.
+
+If you work with client code, proprietary projects, or simply value privacy, freecodeminify.app is the safer choice. Your code never leaves your device.
+
+minifier.org uses server-side minification engines like UglifyJS and cssnano. For advanced JavaScript minification with variable renaming and dead code elimination, a server-side tool may produce smaller output.
+
+---
+
+# Page: freecodeminify.app vs Toptal Minifier
+
+Toptal offers separate JavaScript, CSS, and HTML minifiers. freecodeminify.app combines all three in one tool that runs entirely in your browser.
+
+freecodeminify.app is 100% browser-based, handles HTML, CSS, and JS in one tool, does not rename variables (safe mode), shows full stats, has no ads, works offline, and includes dark mode. Toptal sends code to a server, has separate tools per language, uses UglifyJS for variable renaming, shows compressed size, has minimal ads, requires internet, and has no dark mode.
+
+freecodeminify.app keeps your code on your device with no server round-trip. Toptal's JavaScript minifier uses UglifyJS which can rename variables and remove dead code for maximum compression.
+
+---
+
+# Page: Free HTML Minifier Online
+
+freecodeminify.app minifies HTML by removing comments, collapsing whitespace, and stripping unnecessary spaces between tags. Paste your HTML, get a smaller file instantly. No signup, no server upload — everything runs in your browser.
+
+HTML minification removes HTML comments, collapses multiple whitespace characters into single spaces, removes whitespace between tags, and strips unnecessary spaces around attribute equals signs. Typical savings are 20-40% depending on formatting. Pages with heavy indentation and comments see the biggest reductions.
+
+Minify HTML before deploying to production. Smaller HTML files mean faster initial page loads, especially on mobile connections. Combined with gzip or brotli compression, minified HTML can be 80-90% smaller than the original source.
+
+---
+
+# Page: Free CSS Minifier Online
+
+freecodeminify.app minifies CSS by removing comments, collapsing whitespace, shortening hex colors, and removing unnecessary characters. Paste your stylesheet, get optimized CSS instantly.
+
+CSS minification removes block comments, collapses whitespace around selectors, properties, and values, removes the last semicolon before closing braces, shortens six-digit hex colors to three digits when possible (#ffffff becomes #fff), and replaces 0px with 0. Typical savings are 30-50%.
+
+CSS is render-blocking by default, so reducing its size directly improves Largest Contentful Paint and other Core Web Vitals metrics. A 50KB stylesheet often drops to 25-35KB after minification.
+
+---
+
+# Page: Free JavaScript Minifier Online
+
+freecodeminify.app minifies JavaScript by stripping comments, collapsing whitespace, and removing unnecessary characters. Paste your JS code and get a smaller file instantly.
+
+JavaScript minification removes single-line comments (//), multi-line comments (/* */), extra whitespace, unnecessary line breaks, and redundant semicolons. String literals, template literals, and regular expressions are correctly detected and preserved. freecodeminify.app does not rename variables — it uses conservative minification that preserves all names.
+
+Typical savings are 30-60%. Libraries with extensive documentation comments see the biggest reductions. A 100KB script with JSDoc comments can drop to 40-60KB after minification. Adding gzip compression further reduces transfer size by 60-80%.
+
+---
+
 ## More free tools from Freesuite
 
 - [freejsonformatter.app](https://freejsonformatter.app) — JSON Formatter

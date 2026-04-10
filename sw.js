@@ -4,7 +4,12 @@ const ASSETS = [
     '/index.html',
     '/manifest.json',
     '/og-image.svg',
-    '/favicon.svg'
+    '/favicon.svg',
+    '/pages/vs-minifier-org.html',
+    '/pages/vs-toptal.html',
+    '/pages/html-minifier.html',
+    '/pages/css-minifier.html',
+    '/pages/javascript-minifier.html'
 ];
 
 self.addEventListener('install', (e) => {

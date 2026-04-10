@@ -19,5 +19,10 @@
 
 ## Pages
 - [Home](https://freecodeminify.app/) — Main code minifier tool
+- [vs minifier.org](https://freecodeminify.app/pages/vs-minifier-org) — Privacy comparison with minifier.org
+- [vs Toptal](https://freecodeminify.app/pages/vs-toptal) — Comparison with Toptal's minifier
+- [HTML Minifier](https://freecodeminify.app/pages/html-minifier) — Free HTML minification guide
+- [CSS Minifier](https://freecodeminify.app/pages/css-minifier) — Free CSS minification guide
+- [JavaScript Minifier](https://freecodeminify.app/pages/javascript-minifier) — Free JS minification guide
 
 For the complete text content of all pages, see [llms-full.txt](https://freecodeminify.app/llms-full.txt).

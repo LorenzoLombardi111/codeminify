@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free CSS Minifier Online — Minify CSS Instantly | freecodeminify.app</title>
+    <meta name="description" content="Minify CSS online for free. Remove comments, whitespace, and shorten values. No signup, no upload — runs in your browser.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://freecodeminify.app/pages/css-minifier">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "Article", "headline": "Free CSS Minifier Online", "url": "https://freecodeminify.app/pages/css-minifier" }
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://freecodeminify.app/" },
+        { "@type": "ListItem", "position": 2, "name": "CSS Minifier", "item": "https://freecodeminify.app/pages/css-minifier" }
+    ]}
+    </script>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        { "@type": "Question", "name": "What does CSS minification do?", "acceptedAnswer": { "@type": "Answer", "text": "CSS minification removes comments, collapses whitespace, shortens hex colors (#ffffff to #fff), removes trailing semicolons before closing braces, and replaces 0px with 0." } },
+        { "@type": "Question", "name": "How much does CSS minification save?", "acceptedAnswer": { "@type": "Answer", "text": "CSS minification typically saves 30-50% of file size. Well-commented stylesheets with verbose formatting see the biggest reductions." } },
+        { "@type": "Question", "name": "Does CSS minification break media queries?", "acceptedAnswer": { "@type": "Answer", "text": "No. freecodeminify.app preserves all CSS rules including media queries, keyframes, and custom properties. Only whitespace and comments are removed." } }
+    ]}
+    </script>
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg: #faf9f6; --surface: #f4f2ee; --border: #e8e4dd; --text-primary: #1a1917; --text-secondary: #6b6760; --text-muted: #9e9b96; --accent: #C49A2A; --accent-hover: #A8831F; --accent-text: #ffffff; --font-body: 'Lora', serif; --font-ui: 'DM Sans', sans-serif; }
+        html.dark { --bg: #141412; --surface: #1e1c1a; --border: #2e2b27; --text-primary: #f0ede8; --text-secondary: #9e9b96; --text-muted: #6b6760; --accent: #D4A835; --accent-hover: #C49A2A; --accent-text: #ffffff; }
+        html { font-size: 15px; line-height: 1.6; } body { font-family: var(--font-body); background: var(--bg); color: var(--text-primary); }
+        .header { height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-bottom: 1px solid var(--border); background: var(--bg); }
+        .header-brand { font-family: var(--font-ui); font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: none; }
+        .theme-toggle { font-family: var(--font-ui); font-size: 13px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 6px 12px; cursor: pointer; color: var(--text-secondary); transition: all 0.15s ease; }
+        .theme-toggle:hover { background: var(--border); }
+        .breadcrumb { font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); padding: 12px 24px; max-width: 720px; margin: 0 auto; }
+        .breadcrumb a { color: var(--accent); text-decoration: none; }
+        .landing { max-width: 720px; margin: 0 auto; padding: 0 24px 64px; }
+        .landing h1 { font-size: 28px; font-weight: 700; margin-bottom: 24px; }
+        .landing h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        .landing p { color: var(--text-secondary); margin-bottom: 16px; line-height: 1.7; }
+        .cta { display: inline-block; font-family: var(--font-ui); font-size: 15px; font-weight: 600; background: var(--accent); color: var(--accent-text); padding: 12px 24px; border-radius: 8px; text-decoration: none; margin-top: 24px; transition: all 0.15s ease; }
+        .cta:hover { background: var(--accent-hover); }
+        details { border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 8px; }
+        summary { font-family: var(--font-ui); font-weight: 500; cursor: pointer; color: var(--text-primary); }
+        details p { margin-top: 12px; margin-bottom: 0; }
+        .suite-badge { position: fixed; bottom: 16px; right: 16px; font-family: var(--font-ui); font-size: 11px; color: var(--text-muted); text-decoration: none; }
+        .seo-footer { text-align: center; padding: 32px 24px; font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); }
+        .more-tools { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; }
+        .more-tools-label { font-family: var(--font-ui); font-size: 11px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 12px; }
+        .more-tools-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .more-tools-links a { font-family: var(--font-ui); font-size: 12px; color: var(--accent); text-decoration: none; padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px; transition: all 0.15s ease; }
+        .more-tools-links a:hover { background: var(--surface); }
+    </style>
+</head>
+<body>
+    <header class="header"><a href="/" class="header-brand">freecodeminify.app</a><button class="theme-toggle" id="themeToggle">&#9728;&#65039;</button></header>
+    <nav class="breadcrumb"><a href="/">Home</a> &rsaquo; CSS Minifier</nav>
+
+    <article class="landing">
+        <h1>Free CSS Minifier Online &mdash; Reduce CSS File Size Instantly</h1>
+        <p>freecodeminify.app minifies CSS by removing comments, collapsing whitespace, shortening hex colors, and removing unnecessary characters. Paste your stylesheet, get optimized CSS instantly. No signup &mdash; everything runs in your browser.</p>
+
+        <h2>What does CSS minification remove?</h2>
+        <p>CSS minification on freecodeminify.app removes block comments, collapses whitespace around selectors, properties, and values, removes the last semicolon before closing braces, shortens six-digit hex colors to three digits when possible (#ffffff becomes #fff), and replaces 0px with 0.</p>
+
+        <h2>How much space does CSS minification save?</h2>
+        <p>CSS minification typically saves 30-50% of file size. Well-formatted stylesheets with comments and indentation see the biggest reductions. A 50KB stylesheet often drops to 25-35KB after minification. Combined with gzip compression, total savings exceed 80%.</p>
+
+        <h2>Does CSS minification affect rendering?</h2>
+        <p>No. Minified CSS renders identically in every browser. All selectors, properties, values, media queries, keyframes, and custom properties are preserved. Only formatting characters that have no effect on rendering are removed.</p>
+
+        <h2>When should you minify CSS?</h2>
+        <p>Minify CSS before deploying to production. Smaller stylesheets mean faster page rendering, especially on mobile. CSS is render-blocking by default, so reducing its size directly improves Largest Contentful Paint and other Core Web Vitals metrics.</p>
+
+        <h2>Frequently Asked Questions</h2>
+        <details><summary>What does CSS minification do?</summary><p>CSS minification removes comments, collapses whitespace, shortens hex colors (#ffffff to #fff), removes trailing semicolons before closing braces, and replaces 0px with 0.</p></details>
+        <details><summary>How much does CSS minification save?</summary><p>CSS minification typically saves 30-50% of file size. Well-commented stylesheets with verbose formatting see the biggest reductions.</p></details>
+        <details><summary>Does CSS minification break media queries?</summary><p>No. freecodeminify.app preserves all CSS rules including media queries, keyframes, and custom properties. Only whitespace and comments are removed.</p></details>
+
+        <a href="/" class="cta">Minify your CSS free &rarr;</a>
+    </article>
+
+    <div class="seo-footer"><p>&copy; freecodeminify.app</p><div class="more-tools"><div class="more-tools-label">More free tools from Freesuite</div><div class="more-tools-links"><a href="https://freejsonformatter.app">JSON Formatter</a><a href="https://freebase64.app">Base64 Encoder</a><a href="https://freecaseconverter.app">Case Converter</a><a href="https://freewordcounter.app">Word Counter</a><a href="https://freenotepad.app">Notepad</a><a href="https://freecolorconvert.app">Color Converter</a></div></div></div>
+    <a href="https://freesuite.app" class="suite-badge" target="_blank" rel="noopener"><span class="badge-prefix">by </span>freesuite.app</a>
+    <script>(()=>{const t=document.getElementById('themeToggle');const g=()=>localStorage.getItem('suite_theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const a=(v)=>{document.documentElement.classList.toggle('dark',v==='dark');t.textContent=v==='dark'?'\uD83C\uDF19':'\u2600\uFE0F';localStorage.setItem('suite_theme',v);};a(g());t.addEventListener('click',()=>a(document.documentElement.classList.contains('dark')?'light':'dark'));})();</script>
+</body>
+</html>
